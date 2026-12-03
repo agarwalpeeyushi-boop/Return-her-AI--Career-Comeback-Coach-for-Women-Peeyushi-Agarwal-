@@ -1,0 +1,11 @@
+window.botpress.init({
+  "botId": "c5050dd6-db8f-4b86-8b6f-604c421d3942",
+  "configuration": {
+    "website": {},
+    "email": {},
+    "phone": {},
+    "termsOfService": {},
+    "privacyPolicy": {}
+  },
+  "clientId": "da23f905-5006-4d83-9ee5-06d6e305a14a"
+});
